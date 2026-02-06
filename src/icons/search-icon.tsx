@@ -1,0 +1,15 @@
+export const SearchIcon = () => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="32"
+      height="32"
+      viewBox="0 0 24 24"
+    >
+      <g fill="none" stroke="#000300" strokeWidth="1.5">
+        <circle cx="11.5" cy="11.5" r="9.5" />
+        <path strokeLinecap="round" d="M18.5 18.5L22 22" />
+      </g>
+    </svg>
+  );
+};
